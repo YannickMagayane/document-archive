@@ -1,23 +1,23 @@
-# Archivage de documents
+# Document Archive
 
-Application d'archivage électronique : catégories, documents physiques et numériques, rapports et journal d'audit.
+Electronic archiving app: categories, physical and digital records, reports and an audit log.
 
-## Fonctionnalités
+## Features
 
-- Catégories d'archives
-- Archives numériques et documents physiques
-- Rapports
-- Journal d'audit des actions (django-auditlog)
+- Archive categories
+- Digital archives and physical documents
+- Reports
+- Audit log of user actions (django-auditlog)
 
-## Technologies
+## Tech stack
 
 Django 5.0.6, SQLite
 
-## Lancer le projet en local
+## Run it locally
 
 ```bash
-git clone https://github.com/YannickMagayane/valeur.git
-cd valeur/archivage
+git clone https://github.com/YannickMagayane/document-archive.git
+cd document-archive/archivage
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python manage.py migrate
@@ -25,14 +25,14 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## Organisation du code
+## Code layout
 
 - `archivage/`
 
-## Auteur
+## Author
 
-**Yannick Magayane**, ingénieur logiciel et data scientist à Lubumbashi (RD Congo)
+**Yannick Magayane**, software engineer and data scientist in Lubumbashi, DR Congo
 
-- E-mail : [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
-- LinkedIn : [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
-- GitHub : [YannickMagayane](https://github.com/YannickMagayane)
+- Email: [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
+- LinkedIn: [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
+- GitHub: [YannickMagayane](https://github.com/YannickMagayane)
